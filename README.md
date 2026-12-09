@@ -22,7 +22,8 @@ Lab5_Шикина_БПИ-23-РП-1
 
 ## Способ запуска приложения
 
-Откройте папку проекта в редакторе и запустите `index.html` через **Live Server**
+- Откройте папку проекта в редакторе и запустите `index.html` через **Live Server**
+- Перейдите по ссылке [relique-l.github.io/client_scripts_lab5](https://relique-l.github.io/client_scripts_lab5/) для открытия в браузере
 
 ## Реализованные функции
 
