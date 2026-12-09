@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Каталог товаров</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <header class="header">
+            <h1>Каталог товаров</h1>
+        </header>
+        <main class="container">
+            <section class="controls">
+                <input
+                type="text"
+                id="search"
+                class="control"
+                placeholder="Название товара"/>
+                <select id="category" class="control">
+                    <option value="all">Все категории</option>
+                </select>
+                <select id="sort" class="control">
+                    <option value="none">Без сортировки</option>
+                    <option value="asc">Цена: по возрастанию</option>
+                    <option value="desc">Цена: по убыванию</option>
+                </select>
+            </section>
+            <section id="catalog" class="catalog"></section>
+            <p id="empty" class="empty hidden">Товары не найдены</p>
+        </main>
+        
+        <script type="module" src="app.js"></script>
+    </body>
+</html>
